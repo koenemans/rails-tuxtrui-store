@@ -1,7 +1,11 @@
-# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+tshirt:
+  name: T-Shirt
+  inventory_count: 3
 
-one:
-  name: MyString
+sweater:
+  name: Trui
+  inventory_count: 2
 
-two:
-  name: MyString
+cap:
+  name: Pet
+  inventory_count: 0
